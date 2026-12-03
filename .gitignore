@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.db
+*.db-*
+node_modules/
+target/
+.env
+.venv/
+.env
+.aws/
+__pycache__/
+*.pyc
+*.db
+*.db-*
+node_modules/
+target/
+aws-state.json
